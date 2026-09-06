@@ -25,7 +25,7 @@ const FEATURES = {
     },
     'enableRemoveTarget': {
         name: 'Remove Target',
-        hint: 'NPCs automatically stop targeting player characters at the end of their turn.',
+        hint: 'NPCs automatically stop targeting at the end of their turn.',
         file: 'features/removeTarget.js',
         gmOnly: true
     },

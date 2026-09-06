@@ -11,7 +11,7 @@ async function getOrCreatePlaceholderActor() {
             name,
             type: "npc", // or 'character' if preferred
             img: "modules/iron-codex/tokens/foundrymodules-icon.svg",
-            token: { name },
+            prototypeToken: { name },
             system: {}, // safe empty system data
         });
     }

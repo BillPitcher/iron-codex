@@ -50,7 +50,7 @@ export function init() {
 }
 
 function postCombatMessage(content) {
-    ChatMessage.implementation.create({content: formatMessage(content), user: game.user.isActiveGM.id}).then();
+    ChatMessage.implementation.create({content: formatMessage(content), user: game.user.id}).then();
 }
 
 function formatMessage(chatData) {
