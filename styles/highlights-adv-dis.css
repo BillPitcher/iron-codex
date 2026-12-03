@@ -1,0 +1,32 @@
+/* Edit these colors to customize Highlights, Adv/Dis for light and dark themes.
+ * Only the system's default button (marked autofocus) receives a fill.
+ * The window class is added only when the feature is enabled.
+ */
+.iron-codex-highlights-adv-dis {
+    --iron-codex-advantage-background: #b9e8b5;
+    --iron-codex-advantage-text: #173b18;
+    --iron-codex-advantage-border: #568651;
+    --iron-codex-disadvantage-background: #f4b8b8;
+    --iron-codex-disadvantage-text: #511b1b;
+    --iron-codex-disadvantage-border: #ad5a5a;
+}
+
+.iron-codex-highlights-adv-dis .dialog-buttons button[data-action="advantage"][autofocus] {
+    --iron-codex-highlight-background: var(--iron-codex-advantage-background);
+    --iron-codex-highlight-text: var(--iron-codex-advantage-text);
+    --iron-codex-highlight-border: var(--iron-codex-advantage-border);
+}
+
+.iron-codex-highlights-adv-dis .dialog-buttons button[data-action="disadvantage"][autofocus] {
+    --iron-codex-highlight-background: var(--iron-codex-disadvantage-background);
+    --iron-codex-highlight-text: var(--iron-codex-disadvantage-text);
+    --iron-codex-highlight-border: var(--iron-codex-disadvantage-border);
+}
+
+.iron-codex-highlights-adv-dis .dialog-buttons button:is([data-action="advantage"], [data-action="disadvantage"])[autofocus] {
+    /* Keep the fill visible when hovered or focused by the system. */
+    background: var(--iron-codex-highlight-background);
+    color: var(--iron-codex-highlight-text);
+    border-color: var(--iron-codex-highlight-border);
+    font-weight: bold;
+}

@@ -9,6 +9,12 @@ Iron Codex is a lightweight, modular plugin for Foundry VTT (v13+) that stands i
 	•	🌟 Find My Token — Adds a toolbar button to quickly locate and cycle your owned tokens
 	•	⚠️ Turn Alerts — Displays a warning when it becomes your turn (per-player opt-in)
 	•	🎭 Combat Placeholders — Inserts placeholder combatants for GM tracking or timing tools
+	•	Highlights, Adv/Dis — Fills the default Advantage button light green or Disadvantage button light red in D&D5e roll windows
+
+Enable Highlights, Adv/Dis in Configure Settings → Iron Codex, then reload when prompted.
+This world setting is off by default and applies to the GM and all players when enabled.
+Only the default Advantage or Disadvantage button is colored; Normal rolls keep their standard styling.
+Customize the background, text, and border colors in styles/highlights-adv-dis.css.
 
 🔧 Built entirely with Foundry VTT v13’s modern ApplicationV2 and Hooks API — no legacy code.
 

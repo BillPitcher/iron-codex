@@ -64,6 +64,12 @@ const FEATURES = {
         hint: 'Swap the Combat turn marker.',
         file: 'features/swapTurnMarker.js',
         gmOnly: false
+    },
+    'enableHighlightsAdvDis': {
+        name: 'Highlights, Adv/Dis',
+        hint: 'Fill the default Advantage button light green or Disadvantage button light red in D&D5e roll windows for all players.',
+        file: 'features/highlightsAdvDis.js',
+        gmOnly: false
     }
 
 

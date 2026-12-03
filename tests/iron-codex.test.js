@@ -16,7 +16,8 @@ const FEATURE_KEYS = [
     "enableShowYourTurn",
     "enableCombatPlaceholders",
     "enableCombatTokenVisibility",
-    "enableSwapTurnMarker"
+    "enableSwapTurnMarker",
+    "enableHighlightsAdvDis"
 ];
 
 test("registers settings and wires the token and placeholder controls", async () => {
